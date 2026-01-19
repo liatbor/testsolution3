@@ -1,0 +1,10 @@
+ID;budgetName;targetAmount;Currency_code;spentAmount;contract_ID
+686a949f-5af1-40be-8861-ee6c39e1f4c4;Hardware Procurement;150000;USD;89500;545015aa-96a5-4688-ad25-1e08560399fe
+1f307ec8-7b3d-4f9c-95b4-c5151e66df4e;Software Licenses;45000;USD;32000;545015aa-96a5-4688-ad25-1e08560399fe
+5b86d1a0-1c3b-4014-bb24-2bde8d3207fc;Manufacturing Equipment;250000;USD;175000;808f17d8-2b05-4f9b-968d-7fd30b0a91d3
+57d629b0-c3ec-4de4-988b-938eeeb7c4cb;Raw Materials;80000;USD;65000;808f17d8-2b05-4f9b-968d-7fd30b0a91d3
+9ff282a9-d011-450f-8b05-3f6bb31603cd;Office Supplies Q1-Q2;12000;USD;12000;435df5cf-7382-46dd-831a-24944f48b5ed
+70282bda-872b-4918-8103-71f6c9f3805f;Solar Panels & Equipment;300000;USD;180000;dc48ffcb-9d14-42d2-9d4d-38ab2324ee2c
+c83e7c5e-dd50-4948-8090-e5189fe69dfd;Installation Services;75000;USD;45000;dc48ffcb-9d14-42d2-9d4d-38ab2324ee2c
+4202f3cc-4334-42d7-8b54-fe945eb34cba;Strategy Consulting;60000;USD;25000;c261bb48-8352-41a0-a3b0-18e8e5904a2b
+3adc899c-d769-4911-bfbc-18c385ae14db;Process Optimization;40000;USD;15000;c261bb48-8352-41a0-a3b0-18e8e5904a2b

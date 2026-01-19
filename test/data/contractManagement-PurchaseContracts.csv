@@ -1,0 +1,6 @@
+ID;contractNumber;title;startDate;endDate;status;description;supplier_ID
+545015aa-96a5-4688-ad25-1e08560399fe;PC-2024-001;IT Equipment Supply Contract;2024-01-01;2024-12-31;Active;Annual contract for laptops, servers, and networking equipment;59717a73-a9dc-465a-ae95-a9580a8a3ad8
+808f17d8-2b05-4f9b-968d-7fd30b0a91d3;PC-2024-002;Manufacturing Parts Agreement;2024-02-15;2025-02-14;Active;Supply of specialized manufacturing components and machinery parts;dff940db-85b2-4fb7-9683-db06ac45fb57
+435df5cf-7382-46dd-831a-24944f48b5ed;PC-2024-003;Office Supplies Framework;2024-01-01;2024-06-30;Expired;Quarterly supply of office materials, stationery, and consumables;7b8b1ae5-1cfd-4a12-bce0-555f9fbd54d7
+dc48ffcb-9d14-42d2-9d4d-38ab2324ee2c;PC-2024-004;Solar Panel Installation;2024-03-01;2024-09-30;Active;Supply and installation of solar energy systems for corporate facilities;1d4a0d29-2beb-4798-bfba-b07ac2221079
+c261bb48-8352-41a0-a3b0-18e8e5904a2b;PC-2024-005;Consulting Services Agreement;2024-04-01;2024-12-31;Active;Professional consulting services for business process optimization;61d2f17d-5707-4cf0-b07f-6e6531b1f42b
